@@ -1,0 +1,42 @@
+{
+  "name": "contract-delivery-mcp",
+  "version": "1.0.0",
+  "description": "合同预计发货日期查询 MCP 工具",
+  "type": "module",
+  "bin": {
+    "contract-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "contract",
+    "delivery",
+    "sql-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "commander": "^14.0.1",
+    "mssql": "^11.0.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/mssql": "^9.1.7",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
