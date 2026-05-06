@@ -71,21 +71,6 @@ npm run dev cappm "2024-001-001"
 
 ## MCP Server 配置
 
-### Claude Desktop
-
-编辑 `settings.json`：
-
-```json
-{
-  "mcpServers": {
-    "contract": {
-      "command": "node",
-      "args": ["C:/Users/Administrator/Desktop/预计发货日期网页/contract-mcp/dist/index.js", "--mcp"]
-    }
-  }
-}
-```
-
 ### Cursor
 
 在 Settings → MCP 中添加：
